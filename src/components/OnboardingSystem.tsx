@@ -674,7 +674,7 @@ MAPE = (Σ|Actual - Forecast| / Actual) × 100
           <div className="flex items-center justify-between p-3 bg-gray-700 rounded-md">
             <div>
               <span className="text-sm font-medium text-white">Learn More Links</span>
-              <p className="text-xs text-gray-400">Click "Learn more" links for detailed explanations and examples</p>
+              <p className="text-xs text-gray-400">Click &quot;Learn more&quot; links for detailed explanations and examples</p>
             </div>
             <BookOpenIcon className="w-5 h-5 text-blue-400" />
           </div>
