@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts';
-import { ChevronDownIcon, ChevronUpIcon } from '@heroicons/react/24/outline';
+
 
 const ForecastWorkspace: React.FC = () => {
   const [selectedRow, setSelectedRow] = useState<number | null>(null);
@@ -89,7 +89,7 @@ const ForecastWorkspace: React.FC = () => {
     { label: 'Exceptions', options: ['All', 'High MAPE', 'Bias', 'Big Delta'] }
   ];
 
-  const SparklineChart: React.FC<{ data: any[] }> = ({ data }) => (
+  const SparklineChart: React.FC<{ data: Array<{month: string, value: number}> }> = ({ data }) => (
     <div className="w-24 h-12">
       <ResponsiveContainer width="100%" height="100%">
         <LineChart data={data}>
@@ -232,7 +232,7 @@ const ForecastWorkspace: React.FC = () => {
                     <input
                       type="number"
                       value={row.adjusted}
-                      onChange={(e) => {
+                      onChange={() => {
                         // Handle change
                       }}
                       className="w-20 border border-gray-600 rounded px-2 py-1 text-sm bg-gray-700 text-white"

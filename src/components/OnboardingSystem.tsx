@@ -19,7 +19,7 @@ interface OnboardingStep {
   title: string;
   description: string;
   status: 'pending' | 'in-progress' | 'completed' | 'skipped';
-  icon: React.ComponentType<any>;
+  icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
   action?: string;
   estimatedTime: string;
   helpText: string;

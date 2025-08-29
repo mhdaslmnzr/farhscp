@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { InformationCircleIcon, ExclamationTriangleIcon } from '@heroicons/react/24/outline';
+import { InformationCircleIcon } from '@heroicons/react/24/outline';
 import { LineChart, Line, XAxis, YAxis, ResponsiveContainer, ReferenceLine, ReferenceArea } from 'recharts';
 
 const InventoryWorkspace: React.FC = () => {
@@ -169,7 +169,7 @@ const InventoryWorkspace: React.FC = () => {
     </div>
   );
 
-  const InventoryForecastChart: React.FC<{ data: any[]; safetyStock: number; incomingPOs: any[] }> = ({ data, safetyStock, incomingPOs }) => (
+  const InventoryForecastChart: React.FC<{ data: Array<{day: number, stock: number, incomingPO: any}>; safetyStock: number; incomingPOs: Array<{day: number, quantity: number, supplier: string}> }> = ({ data, safetyStock, incomingPOs }) => (
     <div className="w-32 h-20">
       <ResponsiveContainer width="100%" height="100%">
         <LineChart data={data}>

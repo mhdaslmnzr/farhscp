@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { 
   ExclamationTriangleIcon, 
   ClockIcon, 
-  CheckCircleIcon,
   XCircleIcon,
   ArrowRightIcon,
   InformationCircleIcon,

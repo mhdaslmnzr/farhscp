@@ -1,14 +1,12 @@
 import React, { useState } from 'react';
-import { 
-  Cog6ToothIcon, 
-  UserIcon, 
-  CircleStackIcon, 
+import {
+  Cog6ToothIcon,
+  UserIcon,
+  CircleStackIcon,
   BellIcon,
   EyeIcon,
   DocumentArrowUpIcon,
-  DocumentArrowDownIcon,
   CheckCircleIcon,
-  ExclamationTriangleIcon,
   ChartBarIcon,
   QuestionMarkCircleIcon
 } from '@heroicons/react/24/outline';

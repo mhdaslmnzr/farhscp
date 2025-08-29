@@ -5,11 +5,8 @@ import {
   XCircleIcon,
   DocumentArrowUpIcon,
   DocumentArrowDownIcon,
-  ClockIcon,
   InformationCircleIcon,
-  ChartBarIcon,
-  TruckIcon,
-  CogIcon
+  ChartBarIcon
 } from '@heroicons/react/24/outline';
 
 interface DataValidationRule {

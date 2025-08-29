@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpIcon, ArrowDownIcon, XCircleIcon, CheckCircleIcon } from '@heroicons/react/24/outline';
+import { ArrowUpIcon, ArrowDownIcon, XCircleIcon } from '@heroicons/react/24/outline';
 
 const HomeDashboard: React.FC = () => {
   const [showForecastModal, setShowForecastModal] = useState(false);

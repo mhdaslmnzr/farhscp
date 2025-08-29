@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import AppShell from '../components/AppShell';
+
 import Sidebar from '../components/Sidebar';
 import Header from '../components/Header';
 import InsightsDrawer from '../components/InsightsDrawer';
